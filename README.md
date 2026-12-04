@@ -11,7 +11,7 @@ A read-only packer plugin for Total Commander x64 on Windows. Open supported leg
 
 ## Compatibility
 
-This experimental build supports legacy TIB images with the block-map and NTFS layouts implemented in `tib.hpp`. Other TIB layouts, TIBX, and encrypted backups are outside the supported scope. No Acronis software, Python, or ImDisk is needed at runtime.
+This experimental build supports legacy TIB images with the block-map and NTFS layouts implemented in `tib.hpp`.
 
 ## Build
 
