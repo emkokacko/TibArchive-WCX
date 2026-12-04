@@ -7,7 +7,6 @@ A read-only packer plugin for Total Commander x64 on Windows. Open supported leg
 1. Extract `TibArchive.wcx64` from the release ZIP into a permanent folder.
 2. In Total Commander x64, open **Configuration → Options → Packer → Configure packer extension WCXs**.
 3. Enter `tib` as the extension, select **New type**, and choose `TibArchive.wcx64`.
-4. Select a supported archive and press **Ctrl+Page Down**. Use **F5** to copy files out.
 
 ## Compatibility
 
